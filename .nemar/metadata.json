@@ -1,0 +1,100 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Nguyen, Nhan Duc Thanh": {
+      "orcid": "0000-0002-7451-6080",
+      "affiliations": [
+        {
+          "name": "Aarhus university"
+        }
+      ]
+    },
+    "Mikkelsen, Kaare": {
+      "orcid": "0000-0002-7360-8629",
+      "affiliations": [
+        {
+          "name": "Department of Electrical and Computer Engineering, Center for Ear-EEG, Aarhus University, Aarhus, Denmark"
+        }
+      ]
+    },
+    "Kidmose, Preben": {
+      "orcid": "0000-0001-8628-8057",
+      "affiliations": [
+        {
+          "name": "Department of Electrical and Computer Engineering, Center for Ear-EEG, Aarhus University, Aarhus, Denmark"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8082867",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnhum.2024.1460139",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1109/tnsre.2025.3587637",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001374",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001374",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Event-based Auditory Attention Decoding Dataset Aarhus University",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "18.90 GB (266 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "An EEG dataset for event-based auditory attention decoding, recorded at the Center for Ear-EEG, Aarhus University. It contains 120 recordings from 24 subject labels (about 30.6 hours) across the discrete, multit, speech and spontaneous tasks, sampled at 1000 Hz. This BIDS version converts the original EEGLAB recordings to BrainVision format and preserves the event markers.",
+  "methods_description": "EEG was recorded at 1000 Hz with Brain Products equipment. The original EEGLAB .set files were rewritten as float32 BrainVision files with MNE-Python and pybv, and the event markers were preserved. The study was approved by the Research Ethics Committee at Aarhus University.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory attention decoding"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "event-related responses"
+    }
+  ],
+  "source_hash": "0509d9ff088c11d29643602141ce3d948a74ca6cc9f47286024839c6d7949cdd"
+}
