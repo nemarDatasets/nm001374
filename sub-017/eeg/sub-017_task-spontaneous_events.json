@@ -1,19 +1,31 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "Integer index assigned when reading the BrainVision marker entries (the upstream event category code -1..9 is carried in `trial_type`)."
+  },
+  "trial_type": {
+    "Description": "BrainVision marker label carrying the integer event category from upstream event_description.json (`Comment/<code>`).",
+    "Levels": {
+      "Comment/-1": "invalid (or non-target normal spoken word in speech paradigms; upstream code -1)",
+      "Comment/0": "non-target stimulus/word (upstream code 0)",
+      "Comment/1": "human_name target word category (upstream code 1, speech paradigms)",
+      "Comment/2": "animal_name target word category (upstream code 2)",
+      "Comment/4": "number target word category (upstream code 4, speech paradigms)",
+      "Comment/5": "color target word category (upstream code 5)",
+      "Comment/6": "plant target word category (upstream code 6, speech paradigms)",
+      "Comment/7": "spoken word event in single-speaker narrative paradigm (upstream code 7, speech~speech~attend)",
+      "Comment/8": "trial start marker (upstream code 8)",
+      "Comment/9": "trial end marker (upstream code 9)"
     }
+  }
 }
