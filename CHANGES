@@ -1,3 +1,9 @@
+1.0.2 2026-12-11
+  - Pinned SourceDatasets Version to 1.0.0 matching Zenodo record 8082867.
+  - Reconciled sidecar Manufacturer/ManufacturersModelName (TMSi Mobita) and channel typing (45 EEG + 1 EOG, clearing placeholder Nyquist cutoffs).
+  - Updated README to state BrainVision storage format, 46-channel scalp + ear-EEG + EOG + cRef layout, and upstream trial-block concatenation.
+  - Added .gitattributes keeping metadata and HTML files in regular Git.
+
 1.0.1 2026-12-07
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +14,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-07
-  - NEMAR BIDS conversion of Event-based Auditory Attention Decoding Dataset Aarhus University (DOI 10.5281/zenodo.8082867): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Event-based Auditory Attention Decoding Dataset Aarhus University (DOI 10.5281/zenodo.8082867): initial BIDS conversion from upstream release.
