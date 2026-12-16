@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Event-based Auditory Attention Decoding Dataset Aarhus University",
-  "description": "Scalp and in-ear EEG recordings from 24 participants performing event-based auditory attention decoding (EventAAD) tasks at the Center for Ear-EEG, Aarhus University. Each participant completed four auditory attention paradigms of increasing natural-speech complexity (multi-talker, discrete word, and competing-speech tasks) plus one spontaneous EEG recording. This BIDS release converts the upstream Zenodo EEGLAB recordings to BrainVision format, giving 120 recordings and about 30.6 hours of data.",
-  "methods_description": "EEG was recorded at 1000 Hz with two TMSi Mobita amplifiers, one for 32 Ag/AgCl scalp electrodes and one for 12 IrO2 in-ear electrodes, plus an EOG channel. Participants performed target-word counting and attention tasks with competing spoken streams, including narrative speech. Upstream processing re-referenced each amplifier stream to its common reference, segmented trial blocks, and concatenated them. The EEGLAB .set files were then converted to BrainVision float32 with MNE-Python and pybv.",
+  "description": "Scalp and in-ear EEG recordings from 24 participants performing event-based auditory attention decoding (EventAAD) tasks at Aarhus University. Each participant completed four attention paradigms of increasing natural-speech complexity (multi-talker word counting, discrete competing streams, and competing story snippets with and without predefined target words), plus one spontaneous EEG recording. The dataset is a BIDS conversion to BrainVision format of the upstream Zenodo release and includes event markers for word classes and trial boundaries.",
+  "methods_description": "EEG was recorded at 1000 Hz with two TMSi Mobita amplifiers, one for 32 Ag/AgCl scalp electrodes and one for 12 IrO2 in-ear electrodes, plus an EOG channel. Each participant completed 5 recordings (4 auditory attention paradigms and 1 spontaneous recording). Upstream processing re-referenced each amplifier stream to its common reference and concatenated trial blocks. For this deposit, EEGLAB .set files were converted to BrainVision float32 format with MNE-Python and pybv, with no additional filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,17 +43,18 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "natural speech"
-    },
-    {
       "term": "Attention",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
-      "term": "Electroencephalography",
+      "term": "natural speech"
+    },
+    {
+      "term": "Speech Perception",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     }
   ],
   "related_identifiers": [
@@ -101,5 +102,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7413b9aeeb3393a137b4af6e880802c28e8abdd75ae7f74d3386e32aca509bfa"
+  "source_hash": "8903515c00dcfd015407c3769fe9007bb5444032d4a7c9a19cb546971459dbb5"
 }
