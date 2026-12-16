@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Event-based Auditory Attention Decoding Dataset Aarhus University",
-  "description": "A scalp and in-ear EEG dataset for event-based auditory attention decoding (EventAAD), recorded at the Center for Ear-EEG, Aarhus University. It contains 120 recordings from 24 participants, each completing four auditory attention paradigms of increasing natural-speech complexity plus a spontaneous EEG recording. The data are converted to BIDS in BrainVision format from an upstream Zenodo release.",
-  "methods_description": "EEG was recorded at 1000 Hz with two TMSi Mobita amplifiers, one for 32 Ag/AgCl scalp electrodes and one for 12 IrO2 in-ear electrodes. Each recording has 46 channels (45 EEG and 1 EOG). Paradigms comprised multi-talker and discrete word-counting tasks and competing-speech tasks with or without predefined target words. Upstream EEGLAB files were converted to BrainVision float32 with MNE-Python and pybv.",
+  "description": "Scalp and in-ear EEG recordings from 24 participants performing event-based auditory attention decoding (EventAAD) tasks at the Center for Ear-EEG, Aarhus University. Each participant completed four auditory attention paradigms of increasing natural-speech complexity (multi-talker, discrete word, and competing-speech tasks) plus one spontaneous EEG recording. This BIDS release converts the upstream Zenodo EEGLAB recordings to BrainVision format, giving 120 recordings and about 30.6 hours of data.",
+  "methods_description": "EEG was recorded at 1000 Hz with two TMSi Mobita amplifiers, one for 32 Ag/AgCl scalp electrodes and one for 12 IrO2 in-ear electrodes, plus an EOG channel. Participants performed target-word counting and attention tasks with competing spoken streams, including narrative speech. Upstream processing re-referenced each amplifier stream to its common reference, segmented trial blocks, and concatenated them. The EEGLAB .set files were then converted to BrainVision float32 with MNE-Python and pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,7 +46,9 @@
       "term": "natural speech"
     },
     {
-      "term": "selective attention"
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
       "term": "Electroencephalography",
@@ -99,5 +101,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b0cac278e9a0e25993cacb6ffbac8943e2ab8080027c58532218c861d826cba6"
+  "source_hash": "7413b9aeeb3393a137b4af6e880802c28e8abdd75ae7f74d3386e32aca509bfa"
 }
