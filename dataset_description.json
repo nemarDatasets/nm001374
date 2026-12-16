@@ -1,28 +1,28 @@
 {
-  "Name": "Event-based Auditory Attention Decoding Dataset Aarhus University",
-  "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
-  "License": "CC-BY-4.0",
-  "Authors": [
-    "Nguyen, Nhan Duc Thanh",
-    "Mikkelsen, Kaare",
-    "Kidmose, Preben"
-  ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.5281/zenodo.8082867",
-      "URL": "https://zenodo.org/records/8082867",
-      "Version": "1.0.0"
-    }
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.3389/fnhum.2024.1460139",
-    "https://zenodo.org/records/8082867",
-    "https://doi.org/10.1109/tnsre.2025.3587637"
-  ],
-  "EthicsApprovals": [
-    "The studies involving humans were approved by Research Ethics Committee (Institutional Review Board) at Aarhus University, approval number TECH-2022-007."
-  ],
-  "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the upstream dataset release (Nguyen, Mikkelsen, & Kidmose, 2025, Zenodo v1.0.0, https://doi.org/10.5281/zenodo.8082867) and the associated publications in Frontiers in Human Neuroscience (https://doi.org/10.3389/fnhum.2024.1460139) and IEEE TNSRE (https://doi.org/10.1109/TNSRE.2025.3587637)."
+    "Name": "Event-based Auditory Attention Decoding Dataset Aarhus University",
+    "BIDSVersion": "1.10.0",
+    "DatasetType": "raw",
+    "License": "CC-BY-4.0",
+    "Authors": [
+        "Nguyen, Nhan Duc Thanh",
+        "Mikkelsen, Kaare",
+        "Kidmose, Preben"
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.5281/zenodo.8082867",
+            "URL": "https://zenodo.org/records/8082867",
+            "Version": "1.0.0"
+        }
+    ],
+    "ReferencesAndLinks": [
+        "https://doi.org/10.3389/fnhum.2024.1460139",
+        "https://zenodo.org/records/8082867",
+        "https://doi.org/10.1109/tnsre.2025.3587637"
+    ],
+    "EthicsApprovals": [
+        "The studies involving humans were approved by Research Ethics Committee (Institutional Review Board) at Aarhus University, approval number TECH-2022-007."
+    ],
+    "Version": "1.0.4",
+    "HowToAcknowledge": "Please cite the upstream dataset release (Nguyen, Mikkelsen, & Kidmose, 2025, Zenodo v1.0.0, https://doi.org/10.5281/zenodo.8082867) and the associated publications in Frontiers in Human Neuroscience (https://doi.org/10.3389/fnhum.2024.1460139) and IEEE TNSRE (https://doi.org/10.1109/TNSRE.2025.3587637)."
 }

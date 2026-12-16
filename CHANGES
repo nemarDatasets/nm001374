@@ -1,3 +1,6 @@
+1.0.4 2026-12-16
+  - Regenerated real derivatives/neuralreport/ via neural_report_qc.
+
 1.0.3 2026-12-11
   - Documented exact 5-recording-per-participant BIDS task/run -> upstream paradigm key (distinguishing the 4 experimental paradigms multiT~spoken~count, discrete~discrete~count, speech~speech~focus [task-speech_run-2], and speech~speech~attend [task-speech] from inter-paradigm task-spontaneous recordings).
   - Added upstream event_description.json code dictionary (Comment/-1 through Comment/9) to all 120 *_events.json sidecars and README, and documented upstream extended event columns remaining in Zenodo sub-*.zip archives.
